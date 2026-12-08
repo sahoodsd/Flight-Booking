@@ -12,5 +12,3 @@ export function paginationMeta(
 ): PaginationMeta {
   return { page, limit, total, totalPages: Math.ceil(total / limit) };
 }
-
-const broken: number = 'this is not a number';
